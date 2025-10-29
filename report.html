@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>事務所統合プロジェクト アンケート分析（要約）</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #f8fafc;
+        }
+        /* 見出しのスタイルを元のファイルに近づける */
+        .header-title { color: #003E7A; }
+        .header-bg { background-color: #003E7A; }
+        .section-title { color: #003E7A; }
+        .card-bg { background-color: #ffffff; }
+        .text-main { color: #00124F; }
+        /* 評価スコアの色 */
+        .score-high { color: #2b6cb0; } /* Blue */
+        .score-mid { color: #d97706; } /* Amber */
+        .score-low { color: #dc2626; } /* Red */
+    </style>
+</head>
+<body class="text-main">
+
+    <header class="header-bg text-white p-6 shadow-md">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-2xl md:text-3xl font-bold">事務所統合プロジェクト アンケート分析（要約）</h1>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto p-4 md:p-8">
+
+        <section class="mb-8 card-bg rounded-lg shadow-lg p-6">
+            <h2 class="text-2xl font-bold section-title mb-3">プロジェクト概要</h2>
+            <p class="text-base leading-relaxed">
+                計8件の貴重なご意見に基づき、フィードバックを可視化し、現状の課題を共有するための分析レポートです。
+            </p>
+        </section>
+
+        <section class="mb-8">
+            <h2 class="text-3xl font-bold section-title mb-6 text-center">全体評価（グラフの代替）</h2>
+            <div class="card-bg rounded-lg shadow-lg p-4 md:p-6">
+                <h3 class="text-xl font-bold text-gray-800 mb-4">各エリア・機能の平均評価 (5段階)</h3>
+                <div class="overflow-x-auto">
+                    <table class="w-full min-w-[500px] text-left">
+                        <thead>
+                            <tr class="border-b-2 border-gray-300">
+                                <th class="py-2 px-3 font-bold">評価</th>
+                                <th class="py-2 px-3 font-bold">項目名</th>
+                                <th class="py-2 px-3 font-bold text-right">平均スコア</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b border-gray-200">
+                                <td class="py-3 px-3">🔵 高評価</td>
+                                <td class="py-3 px-3 font-medium">OPルーム(日勤)</td>
+                                <td class="py-3 px-3 font-bold text-right score-high">3.63 点</td>
+                            </tr>
+                            <tr class="border-b border-gray-200">
+                                <td class="py-3 px-3">🔵 高評価</td>
+                                <td class="py-3 px-3 font-medium">OPルーム(夜勤)</td>
+                                <td class="py-3 px-3 font-bold text-right score-high">3.63 点</td>
+                            </tr>
+                            <tr class="border-b border-gray-200">
+                                <td class="py-3 px-3">🔵 高評価</td>
+                                <td class="py-3 px-3 font-medium">発送作業スペース</td>
+                                <td class="py-3 px-3 font-bold text-right score-high">3.63 点</td>
+                            </tr>
+                            <tr class="border-b border-gray-200">
+                                <td class="py-3 px-3">🔵 高評価</td>
+                                <td class="py-3 px-3 font-medium">運用ルールの効率性</td>
+                                <td class="py-3 px-3 font-bold text-right score-high">3.50 点</td>
+                            </tr>
+                            <tr class="border-b border-gray-200">
+                                <td class="py-3 px-3">🟠 要注意</td>
+                                <td class="py-3 px-3 font-medium">入電体制の変化</td>
+                                <td class="py-3 px-3 font-bold text-right score-mid">3.25 点</td>
+                            </tr>
+                            <tr class="border-b border-gray-200">
+                                <td class="py-3 px-3">🟠 要注意</td>
+                                <td class="py-3 px-3 font-medium">倉庫・発送の動線</td>
+                                <td class="py-3 px-3 font-bold text-right score-mid">3.13 点</td>
+                            </tr>
+                            <tr class="border-b border-gray-200 bg-red-50">
+                                <td class="py-3 px-3">🔴 低評価</td>
+                                <td class="py-3 px-3 font-medium">休憩スペース</td>
+                                <td class="py-3 px-3 font-bold text-right score-low">3.00 点</td>
+                            </tr>
+                            <tr class="border-b border-gray-200 bg-red-50">
+                                <td class="py-3 px-3">🔴 低評価</td>
+                                <td class="py-3 px-3 font-medium">倉庫スペース</td>
+                                <td class="py-3 px-3 font-bold text-right score-low">3.00 点</td>
+                            </tr>
+                            <tr class="bg-red-50">
+                                <td class="py-3 px-3">🔴 低評価</td>
+                                <td class="py-3 px-3 font-medium">休憩室の機能変化</td>
+                                <td class="py-3 px-3 font-bold text-right score-low">3.00 点</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-8">
+            <h2 class="text-3xl font-bold section-title mb-6 text-center">総評と主要課題</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-red-50 border border-red-200 p-4 rounded-lg shadow-sm">
+                    <h4 class="font-bold text-red-700 text-lg mb-1">🔴 低評価項目</h4>
+                    <p class="text-sm text-red-900">
+                        「休憩スペース」「倉庫スペース」「休憩室の機能変化」の3項目は改善が必要です。
+                    </p>
+                </div>
+                <div class="bg-orange-50 border border-orange-200 p-4 rounded-lg shadow-sm">
+                    <h4 class="font-bold text-orange-700 text-lg mb-1">🟠 共通の課題</h4>
+                    <p class="text-sm text-orange-900">
+                        「靴箱・アウター掛け」の配置と導線（出退勤時）について、複数の指摘が寄せられています。
+                    </p>
+                </div>
+                <div class="bg-blue-50 border border-blue-200 p-4 rounded-lg shadow-sm">
+                    <h4 class="font-bold text-blue-700 text-lg mb-1">🔵 高評価項目</h4>
+                    <p class="text-sm text-blue-900">
+                        「OPルーム」や「発送スペース」など、主要な執務エリアは比較的高評価です。
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <section>
+            <h2 class="text-3xl font-bold section-title mb-6 text-center">項目別の主なご意見（抜粋）</h2>
+            <div class="card-bg rounded-lg shadow-lg p-4 md:p-6">
+                
+                <div class="mb-6">
+                    <h3 class="text-xl font-bold section-title border-b-2 border-gray-200 pb-2 mb-3">
+                        ④ 休憩スペース (評価 3.00)
+                    </h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>「元に戻した方がいいのでは？」「窮屈」「近すぎて休めない」</li>
+                        <li>「机があり狭くて引っかかる」「部屋が明るすぎて落ち着けない」</li>
+                        <li>「夜勤時、ウォーターサーバーが仮眠室内にあり使いづらい」</li>
+                        <li>「ウォーターサーバーとゴミ箱はオペレーションスペースへ移動した方が良い」</li>
+                    </ul>
+                </div>
+                
+                <div class="mb-6">
+                    <h3 class="text-xl font-bold section-title border-b-2 border-gray-200 pb-2 mb-3">
+                        ⑤ 倉庫スペース (評価 3.00)
+                    </h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>「シューズボックス、傘たてなどは入口の近くがいい」</li>
+                        <li>「（倉庫は）あまり出入りをしないため、靴箱・衣文かけは入り口付近に戻した方がよさそう」</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-xl font-bold section-title border-b-2 border-gray-200 pb-2 mb-3">
+                        ⑥ その他（導線に関する意見）
+                    </h3>
+                    <ul class="list-disc list-inside space-y-2 text-gray-800">
+                        <li>「アウター・傘掛けと私物ロッカーを入口のほうに置いてはどうか」</li>
+                        <li>「靴箱と傘立ては、雨で靴が濡れた状態で室内を歩くことを考えると出入り口付近のほうがいい」</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-[#00124F] text-white p-6 text-center mt-12">
+        <p class="text-sm">© 事務所統合プロジェクトチーム</p>
+    </footer>
+
+</body>
+</html>
